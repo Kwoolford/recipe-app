@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv init *)",
+      "Bash(uv add *)",
+      "Bash(uv run *)",
+      "Bash(where uv *)",
+      "Bash(\"C:\\\\Users\\\\Kyle\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Scripts\\\\uv.exe\" run *)",
+      "PowerShell(Test-Path *)",
+      "Bash(ollama pull *)"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+[project]
+name = "recipe-app"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "ollama>=0.6.1",
+    "pydantic>=2.13.3",
+    "requests>=2.33.1",
+    "streamlit>=1.56.0",
+]
